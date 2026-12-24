@@ -1,0 +1,14 @@
+Library/
+Temp/
+Logs/
+obj/
+bin/
+Builds/
+Release/
+UserSettings/
+.vs/
+.utmp/
+*.csproj
+*.sln
+*.slnx
+*.user
